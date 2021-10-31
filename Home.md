@@ -117,7 +117,7 @@ pembuatan fitur save/load user progress pada cloud bertujuan agar player bisa me
 # 4. **Technical Design**
 <a name="cd"><a>
 ## 4.1 **Class Diagram**
-![Class Diagram](https://i.ibb.co/JHStzgV/Class-Diagram.png)
+![Class Diagram]()
 <a name="acd"><a>
 ## 4.2 **Activity Diagram**
 ![Activity Diagram](https://i.ibb.co/zPsWMhL/diagramnieea.png)
