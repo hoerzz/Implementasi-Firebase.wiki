@@ -121,7 +121,7 @@ pembuatan fitur save/load user progress pada cloud bertujuan agar player bisa me
 <a name="acd"><a>
 ## 4.2 **Activity Diagram**
 ![Activity Diagram](https://i.ibb.co/3R4ZLZQ/68747470733a2f2f692e6962622e636f2f7a5073574d684c2f6469616772616d6e696565612e706e67.png)
-![Activity Diagram](https://i.ibb.co/KGb6KN5/136327321-db468c13-2860-4e43-83e1-c9f6e6ef7f14.png" alt="136327321-db468c13-2860-4e43-83e1-c9f6e6ef7f14)
+![Activity Diagram](https://i.ibb.co/KGb6KN5/136327321-db468c13-2860-4e43-83e1-c9f6e6ef7f14.png)
 
 <a name="ad"><a>
 # 5. **Administrative Data**
