@@ -139,9 +139,11 @@ pembuatan fitur save/load user progress pada cloud bertujuan agar player bisa me
 <a name="rc"><a>
 # 6. **Reusable Codes**
 <a name="gmm"><a>
-###  6.1 **Game Manager Module**
+###  6.1 **ResourceController Module**
 ###    6.1.1 **Description**
-Modul ini AchivmentController digunakan untuk mnambahkan hadiah setlah membuka level selanjutnya edangkan ResourcController di gunakan untuk membuka level-level yang ada di dalam game terebut AchivementController.cs ResourceController.cs
+Modul ini ResourceController digunakan untuk mengatur sebuah level, cost dan untuk membuka level yang dimana bisa mengatur level yang akan dibuka untuk selanjutnya
+
+Modul ini terdiri dari sebuah class bernama ResourceController.cs
 ###    6.1.2 **How to Use**
 jika terdapat dimana kondisi membuka level selanjutnya maka kita akan mendapatkan bonus coin dari stelah membuka level selanjutnya.
 
